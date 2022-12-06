@@ -1,8 +1,8 @@
 The goals of the Minimally Viable Product will be simple and contain the basic functionality needed for the site to operate.  See the Roadmap for specific future project goals.  The primary objective of this site is to provide a way to aggregate useful posts from the Discord server in a way that allows students to easily see helpful posts that relate to their current classes.  Posts should be submitted to the site initially and should be grouped by class.  The information in the posts ideally will expand on topics learned in class, provide clarification to topics discussed in class, or give useful insight.
 
 * Requirements:
-** Site should contain a frontend, backend, and at least one database to store data
-*** Frontend should be made with React
+* * Site should contain a frontend, backend, and at least one database to store data
+* * * Frontend should be made with React
 *** Backend should be .NET 6.0 API
 *** Database is still being reviewed
 ** Users should have the ability to login with a username and password
