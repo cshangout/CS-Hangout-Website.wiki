@@ -1,0 +1,1 @@
+The frontend of the site will be built using React 
