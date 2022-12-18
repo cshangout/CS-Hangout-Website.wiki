@@ -4,7 +4,7 @@ The goals of the Minimally Viable Product will be simple and contain the basic f
   * Site should contain a frontend, backend, and at least one database to store data
     * Frontend should be made with React
     * Backend should be .NET 6.0 API
-    * Database is still being reviewed
+    * Database tables should be able to store posts with relevant properties and perform authentication
   * Users should have the ability to login with a username and password
     * Users should be required to provide a valid SNHU email address before being able to create an account
     * Users should be assigned a role of either Admin, Moderator, or User based on predefined criteria
