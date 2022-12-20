@@ -18,7 +18,7 @@ Essentially, we will have 2 "main" branches, master and development.  The proces
 * Once you are finished working, you will submit a pull request to merge your feature branch with development
   * See the PR creation section below for more details
 * Once enough features have been completed to warrant a new production release, I will create a PR for the development branch to merge with master
-<hr>
+<hr/>
 # Pull Request Process
 ## Before Creating the PR
 * Before submitting a pull request:
