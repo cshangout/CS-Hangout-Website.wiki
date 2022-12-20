@@ -32,10 +32,8 @@ There are tons and tons of others so play around with your IDE and make it work 
   * To accomplish this, we will use NVM (Node Version Manager).
   * Follow this guide for NVM installation steps on Windows, Mac, or Linux:
     * https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/
-* Once NVM is installed, install the version of project's current node version 19.2.0 by running the following command in the terminal:<br>
- ``` nvm install 19.2.0 ```
-  * After the install, you will need to select the Node version to use by running the following command in the terminal:<br>
- ``` nvm use 19.2.0 ```
+* Once NVM is installed, install the version of project's current node version 19.2.0 by running the following command in the terminal: ``` nvm install 19.2.0 ```
+  * After the install, you will need to select the Node version to use by running the following command in the terminal: ``` nvm use 19.2.0 ```
 
 
 # Running the program locally
@@ -56,6 +54,7 @@ To begin running the program locally, follow the below steps:
 * Once all dependencies have been installed, you may run the program
   * Within the client directory, run the following command:
 ```npm start```
+  * If successful, your browser should open and you should see the frontend displayed at the URL http://localhost:3000
 
 
 
