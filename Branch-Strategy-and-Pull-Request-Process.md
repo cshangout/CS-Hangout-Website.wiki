@@ -36,19 +36,24 @@ Essentially, we will have 2 "main" branches, master and development.  The proces
   * On the "Open a Pull Request" screen, make sure the title of your PR relates to the issue you worked and add some comments to detail the changes you've made.  
     * Comments should at most provide a quick overview of the changes
     * Again confirm the correct branch is being pulled into development
+    * On the right side, fill in all potential options
+      * **Add ndohertyjr as the reviewer**
+      * Add applicable labels based on the ticket, select the CS Hangout Website project, and add the associated issue under the Development option
     * Click "Create Pull Request"
 ![image](https://user-images.githubusercontent.com/51974523/208580385-e9eb952d-7c27-449c-a2d3-c6908a121f19.png)
-
-* PR approved (delete): 
+* Your PR will be created.  Any merge conflicts will appear on the PR if they exist.
+  * Currently there is not a CI/CD pipeline but eventually we may add automation checks to this process.
+  * If there are no merge conflicts on the PR, simply await the review of the code
+    * Code will be reviewed to confirm that coding requirements are met
+    * If there are merge conflicts or the code review requires action, simply work on the changes in your existing branch locally and push them up to the remote branch.  The PR should not have to be cancelled or resubmitted.
+  * Once the PR is approved, be sure to delete your feature branch so we do not get cluttered.
 ![image](https://user-images.githubusercontent.com/51974523/208580728-6abe84eb-12fe-486b-bf4f-a4b0a2141f12.png)
 
+This should be everything you need to get started on creating pull requests.  It can be a confusing process initially so please reach out with any questions.  If you need additional help on the process of how to submit a pull request, follow this guide:
+  * https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request
 
-  * Pull request guide for GitHub:
-    * https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request
-  * Ensure you link your associate story with the pull request so it closes automatically upon completion
+## Completed PRs
+Once the PR has been completed, please ensure your associate issue has been marked as done.  If you did not configure it to automatically close the issue upon PR completion, you will need to navigate to the issue and close it manually.  Issues should only be closed upon the associated branch being merged into the development branch.
 
-Once the pull request is submitted:
-  * Code will be reviewed to confirm that coding requirements are met
-    * If there are comments on the pull request, all comments must be resolved prior to completion of the PR
-  * Once your PR is merged successfully, delete your branch and change your story to "Done" if not done automatically
+
   
