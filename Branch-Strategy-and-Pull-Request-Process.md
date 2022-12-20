@@ -31,7 +31,7 @@ Essentially, we will have 2 "main" branches, master and development.  The proces
 * To create your pull request, follow the below steps:
   * Click the button on the repository main page (you may also use the similar button under the "Pull Requests" tab:<br>
 ![image](https://user-images.githubusercontent.com/51974523/208581549-a27fc7f6-42fb-4b50-bd0a-86ec20c4fce9.png)
-  * On the next screen, ensure the branch you worked on is being pulled into the "development" branch.
+  * On the next screen, ensure the branch you worked on is being pulled into the "development" branch.  Review the changes your commits contain and ensure nothing is missing.  Click "Create Pull Request"
   * Screenshot of pre pr creation: 
 ![image](https://user-images.githubusercontent.com/51974523/208579374-507e4323-c7f3-44f6-b4a0-1f58897b138e.png)
  * PR creation: 
