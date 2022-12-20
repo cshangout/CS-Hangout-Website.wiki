@@ -56,6 +56,29 @@ To begin running the program locally, follow the below steps:
 ```npm start```
   * If successful, your browser should open and you should see the frontend displayed at the URL http://localhost:3000
 
+# Project Structure
+## Directory Structure
+To simplify the layout of the React Components, we will create new directories for each component as they are created.  Since bootstrap will be used, we will seldom use our own .css files, so only create the file if needed for the component.  Our directory structure should look like:
+
+| RootProject
+  | src
+    | Directory for component
+      - Component.js
+      - ComponentTests.js  
+      - Component.css (optional)
+
+In practice for a component called Header this would look like:
+| RootProject
+  | src
+    | Header
+      - Header.js
+      - HeaderTests.js
+      - Header.css
+
+## File Structure and Naming Conventions
+Keep in mind during development that React is made of potentially many components coming together to form a page, but there will be times when something you need to create doesn't fit specifically as a new component.  We may need a directory for helpers or something of the like.  When naming new files, please use the naming conventions detailed here:
+* https://www.upbeatcode.com/react/react-naming-conventions/
+
 
 
 
