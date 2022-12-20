@@ -12,7 +12,7 @@ Essentially, we will have 2 "main" branches, master and development.  The proces
   * Branches should follow the below naming convention:<br>
     ` [Issue Number] - [Title of Issue] `
   * Using the following issue as an example, the new feature branch would be:
-![image](https://user-images.githubusercontent.com/51974523/208577036-27585329-0f91-4ae9-a115-b0475961b8fc.png)
+![image](https://user-images.githubusercontent.com/51974523/208577036-27585329-0f91-4ae9-a115-b0475961b8fc.png) <br>
     ` 9 - Onboarding Pull Request and Review Process `
   
 
