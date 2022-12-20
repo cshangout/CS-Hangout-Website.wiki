@@ -50,8 +50,13 @@ To begin running the program locally, follow the below steps:
     * If you receive popup asking to trust the authors, select "Yes" if you trust us.  If not, you won't be able to open the project and can probably stop reading the rest of this guide.
 * With the project open in VS Code, you will need to install the required dependencies.  
   * Open up a terminal session and navigate to the client directory
-  * Run the command ```npm install``` in the terminal
+  * Run the command ```npm install``` in the terminal <br>
 ![image](https://user-images.githubusercontent.com/51974523/208592843-bb3ffec8-1b8b-4e02-8385-22fcd5f5e739.png)
+  * This will install all project dependencies specified in the package.json file
+* Once all dependencies have been installed, you may run the program
+  * Within the client directory, run the following command:
+```npm start```
+
 
 
 
