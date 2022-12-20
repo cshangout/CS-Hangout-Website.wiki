@@ -9,7 +9,7 @@ Essentially, we will have 2 "main" branches, master and development.  The proces
 * The development branch can be seen as our "working" branch
   * When you begin to work on a feature or other story, you will start by creating a new branch that is based on the "development" branch
 ![image](https://user-images.githubusercontent.com/51974523/208575899-45f80ad1-c828-4d4e-9b4c-a2d5e56c44a8.png)
-  * Branches should follow the below naming convention:
+  * Branches should follow the below naming convention:\n
     ` [Issue Number] - [Title of Issue] `
   * Using the following issue as an example, the new feature branch would be:
 ![image](https://user-images.githubusercontent.com/51974523/208577036-27585329-0f91-4ae9-a115-b0475961b8fc.png)
