@@ -10,18 +10,37 @@ Essentially, we will have 2 "main" branches, master and development.  The proces
   * When you begin to work on a feature or other story, you will start by creating a new branch that is based on the "development" branch <br>
 ![image](https://user-images.githubusercontent.com/51974523/208575899-45f80ad1-c828-4d4e-9b4c-a2d5e56c44a8.png)
   * Branches should follow the below naming convention:<br>
-    ` [Issue Number] - [Title of Issue] `
+    ` [Issue Number]_[Title of Issue] `
   * Using the following issue as an example, the new feature branch would be:
 ![image](https://user-images.githubusercontent.com/51974523/208577036-27585329-0f91-4ae9-a115-b0475961b8fc.png) <br>
-    ` 9 - Onboarding Pull Request and Review Process `
-  
+    ` 9_Onboarding_Pull_Request_and_Review_Process `
+* With your new branch, you will complete the issue to meet the acceptance criteria
+* Once you are finished working, you will submit a pull request to merge your feature branch with development
+  * See the PR creation section below for more details
+* Once enough features have been completed to warrant a new production release, I will create a PR for the development branch to merge with master
+<hr>
+# Pull Request Process
+## Before Creating the PR
+* Before submitting a pull request:
+  * Confirm that your local is able to build and run successfully for any project you have worked on.
+    * For instance, run the frontend and backend locally if you made changes to the site an ensure it runs.
+  * Confirm all unit tests in the project pass successfully (not just tests you've created for this issue)
+  * Rebased with the development branch prior to submitting your PR to avoid merge conflicts
 
-Before submitting a pull request:
-  * Confirm that your local is able to build successfully for any project you have worked on.
-  * Confirm all unit tests in the project pass successfully
-  * Rebased with the master branch prior to submitting your PR to avoid merge conflicts
+## Creating the PR
+* To create your pull request, follow the below steps:
+  * Click the button on the repository main page (you may also use the similar button under the "Pull Requests" tab:<br>
+![image](https://user-images.githubusercontent.com/51974523/208581549-a27fc7f6-42fb-4b50-bd0a-86ec20c4fce9.png)
+  * This will take you to 
+  * Screenshot of pre pr creation: 
+![image](https://user-images.githubusercontent.com/51974523/208579374-507e4323-c7f3-44f6-b4a0-1f58897b138e.png)
+ * PR creation: 
+![image](https://user-images.githubusercontent.com/51974523/208580385-e9eb952d-7c27-449c-a2d3-c6908a121f19.png)
 
-To create your pull request, follow the below steps:
+* PR approved (delete): 
+![image](https://user-images.githubusercontent.com/51974523/208580728-6abe84eb-12fe-486b-bf4f-a4b0a2141f12.png)
+
+
   * Pull request guide for GitHub:
     * https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request
   * Ensure you link your associate story with the pull request so it closes automatically upon completion
