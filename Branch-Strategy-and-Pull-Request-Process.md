@@ -32,13 +32,11 @@ Essentially, we will have 2 "main" branches, master and development.  The proces
   * Click the button on the repository main page (you may also use the similar button under the "Pull Requests" tab:<br>
 ![image](https://user-images.githubusercontent.com/51974523/208581549-a27fc7f6-42fb-4b50-bd0a-86ec20c4fce9.png)
   * On the next screen, ensure the branch you worked on is being pulled into the "development" branch.  Review the changes your commits contain and ensure nothing is missing.  Click "Create Pull Request".
+![image](https://user-images.githubusercontent.com/51974523/208579374-507e4323-c7f3-44f6-b4a0-1f58897b138e.png)
   * On the "Open a Pull Request" screen, make sure the title of your PR relates to the issue you worked and add some comments to detail the changes you've made.  
     * Comments should at most provide a quick overview of the changes
     * Again confirm the correct branch is being pulled into development
     * Click "Create Pull Request"
-![image](https://user-images.githubusercontent.com/51974523/208579374-507e4323-c7f3-44f6-b4a0-1f58897b138e.png)
-
- * PR creation: 
 ![image](https://user-images.githubusercontent.com/51974523/208580385-e9eb952d-7c27-449c-a2d3-c6908a121f19.png)
 
 * PR approved (delete): 
